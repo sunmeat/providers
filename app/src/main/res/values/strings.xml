@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Екран налаштувань</string>
+    <string name="preference_changed">Налаштування змінено: %s</string>
+    <string name="prefs_summary">Чекбокс 1: %b, Чекбокс 2: %b, Список 1: %s, Текст 1: %s</string>
+    <string name="additional_settings">Додаткові налаштування</string>
+    <string name="first_checkbox_title">Перший</string>
+    <string name="first_checkbox_summary">Пункт налаштувань 5.1</string>
+    <string name="second_checkbox_title">Другий</string>
+    <string name="second_checkbox_summary">Пункт налаштувань 5.2</string>
+    <string name="default_et1">якийсь текст</string>
+    <string name="first_category_title">Перша категорія налаштувань</string>
+    <string name="cb1_title">Перший пункт налаштувань</string>
+    <string name="cb1_summary">Опис пункту з чекбоксом</string>
+    <string name="et1_title">Другий пункт налаштувань</string>
+    <string name="et1_summary">Це пункт з текстовим полем, натисніть і перевірте!</string>
+    <string name="et1_dialog_title">Напишіть тут якийсь текст</string>
+    <string name="second_category_title">Друга категорія налаштувань</string>
+    <string name="list1_title">Третій пункт налаштувань</string>
+    <string name="list1_summary">Це пункт зі списком варіантів, натисніть і перевірте!</string>
+    <string name="list1_dialog_title">Виберіть щось</string>
+    <string name="switch1_summary_off">Ричажок вимкнено</string>
+    <string name="switch1_summary_on">Ричажок увімкнено</string>
+    <string name="switch1_switch_text_off">Четвертий пункт вимкнено</string>
+    <string name="switch1_switch_text_on">Четвертий пункт увімкнено</string>
+    <string name="new_screen_title">П\'ятий пункт налаштувань</string>
+    <string name="new_screen_summary">Перейти до додаткових налаштувань</string>
+    <string name="sixth_screen_title">Крутий шостий пункт</string>
+    <string name="sixth_screen_summary">Впливає на системні налаштування</string>
+    <string name="cb4_title">Сьомий пункт</string>
+    <string name="cb4_summary">Впливає на восьмий пункт!</string>
+    <string name="et2_title">Восьмий пункт</string>
+    <string name="et2_summary">Працює, якщо є галочка на 7 пункті</string>
+    <string name="set1">Виставити налаштування</string>
+    <string name="set2">Прочитати налаштування</string>
+    <string name="alert">Поточні налаштування</string>
+    <string name="message">Усі налаштування:\n\n</string>
+
+    <string-array name="text_style">
+        <item>Щось</item>
+        <item>Щось інше</item>
+        <item>Щось особливе</item>
+        <item>Щось шоб було</item>
+    </string-array>
+
+    <string-array name="text_style_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+</resources>
